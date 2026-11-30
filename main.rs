@@ -49,7 +49,7 @@ fn main() {
                 let i = 100 * row + col;
                 if zb[i].is_finite() {
                     let range = zmax - zmin;
-                    let k = if range >= 0.0 {
+                    let k = if range > 0.0 {
                         let a = zb[i] - zmin;
                         let b = a / range;
                         (b * 8.0).round() as usize
